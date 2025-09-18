@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+frontend/newtodolist/node_modules/
+server/node_modules/
+
+# Build outputs
+frontend/newtodolist/build/
+server/build/
+dist/
+
+# Environment files
+.env
+server/.env
+frontend/newtodolist/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+*.lcov
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
