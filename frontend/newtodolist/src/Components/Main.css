@@ -1,0 +1,268 @@
+/* General container */
+.Main {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Task section */
+.tasks {
+  background: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Username */
+.tasks h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input + button */
+.additems {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.additems input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.additems button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.additems button:hover {
+  background: #45a049;
+}
+
+/* Items list */
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.items div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.items div:hover {
+  background: #f1f1f1;
+}
+
+/* Checkbox + text */
+.items input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.items span.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Remove button */
+.items button {
+  background: #ff4d4d;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.items button:hover {
+  background: #e60000;
+}
+
+/* Clear button */
+.items > button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  background: #f39c12;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.items > button:hover {
+  background: #d68910;
+}
+
+/* Empty message */
+.items p {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .tasks {
+    padding: 15px;
+  }
+
+  .additems {
+    flex-direction: column;
+  }
+
+  .additems button {
+    width: 100%;
+  }
+
+  .items div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .items button {
+    align-self: flex-end;
+  }
+}
+
+
+.loginandsignup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 350px;
+  margin: 40px auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.loginandsignup p {
+  margin: 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Links */
+.loginandsignup a {
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+/* Signup button */
+.loginandsignup a:first-of-type {
+  background: #4caf50;
+  color: white;
+}
+
+.loginandsignup a:first-of-type:hover {
+  background: #45a049;
+}
+
+/* Login button */
+.loginandsignup a:last-of-type {
+  background: #3498db;
+  color: white;
+}
+
+.loginandsignup a:last-of-type:hover {
+  background: #2980b9;
+}
+
+/* Header (username + logout button) */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+/* Username text */
+.header h2 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 0;
+}
+
+/* Logout button */
+.logout {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #ff4d4d;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout:hover {
+  background: #e60000;
+}
+
+/* Responsive header */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .header h2 {
+    font-size: 1rem;
+  }
+
+  .logout {
+    align-self: flex-end;
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .loginandsignup {
+    max-width: 90%;
+    padding: 15px;
+  }
+
+  .loginandsignup a {
+    width: 100%;
+    text-align: center;
+  }
+}
