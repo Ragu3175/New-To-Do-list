@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Link,useNavigate} from "react-router-dom"
 import axios from 'axios'
@@ -46,6 +45,7 @@ function Main({items,setItems,setUser,user}) {
         }
       })
       setItems((prev) => prev.filter((item) => item._id !== id))
+      console.log('Task deleted successfully!');
     }catch(err){
       console.error("something went wrong while delete",err);
     }
@@ -104,9 +104,9 @@ function Main({items,setItems,setUser,user}) {
                 </div>
                 
             </div>
-          ):(
+          ):
             <Register/>
-          )}
+          }
         </div>
     </div>
   )
@@ -115,8 +115,10 @@ export default Main
 
 
 //  <div className="loginandsignup">
-          //     <Link to={'/signup'}>Signup</Link>
-          //     <p>already have an account </p>
-          //     <Link to={'/login'}>Login</Link>
-          //   </div>
+//           <Link to={'/signup'}>Signup</Link>
+//           <p>already have an account </p>
+//           <Link to={'/login'}>Login</Link>
+//         </div>
 
+
+   
