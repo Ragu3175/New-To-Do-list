@@ -38,6 +38,7 @@
   outline: none;
 }
 
+/* Button to add a new item */
 .additems button {
   padding: 10px 15px;
   border: none;
