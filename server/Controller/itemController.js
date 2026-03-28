@@ -48,6 +48,7 @@ const updateItems = async(req,res) => {
         }
         item.completed = !item.completed;
         await item.save();
+        console.log(`Item with ID ${req.params.id} updated successfully. New completed status: ${item.completed}`);
         res.status(201).json({message:"updated successfully"})
     }catch(err){
         res.status(500).json({message:"server error while updating"})
@@ -64,6 +65,3 @@ const clearItems = async(req,res) => {
 }
 
 module.exports={getItem,addItem,deleteItem,clearItems,updateItems}
-
-
-
