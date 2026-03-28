@@ -58,7 +58,8 @@ const updateItems = async(req,res) => {
 const clearItems = async(req,res) => {
     try{
         const items = await itemslist.deleteMany({userId:req.user.id});
-        res.status(201).json({message:"items cleared succesfully",deletecount:items.deleteCount});
+        console.log(`Cleared all items for user ID: ${req.user.id}. Deleted count: ${items.deletedCount}`);
+        res.status(201).json({message:"items cleared succesfully",deletecount:items.deletedCount});
     }catch(err){
         res.status(500).json({message:"server error while clearing",err});
     }
